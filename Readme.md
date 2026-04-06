@@ -6,7 +6,7 @@
 
 A robust, full-stack Decentralized Finance (DeFi) application featuring an algorithmic, exogenous, and heavily overcollateralized stablecoin. This project demonstrates core smart contract engineering, risk management, and local blockchain interactions.
 
-> **🖥️ Frontend Repository:** [Insert the link to your Next.js repo here]
+> **🖥️ Frontend Repository:** https://github.com/BhupinderrSingh/DeFi-Frontend
 
 ## 📖 About the Project
 
@@ -43,8 +43,8 @@ You must have [Git](https://git-scm.com/) and [Foundry](https://getfoundry.sh/) 
 ### Installation
 Clone the repository and install the required dependencies:
 ```bash
-git clone [https://github.com/BhupinderrSingh/YOUR-REPO-NAME.git](https://github.com/BhupinderrSingh/YOUR-REPO-NAME.git)
-cd YOUR-REPO-NAME
+git clone [https://github.com/BhupinderrSingh/DeFi-Stablecoin.git](https://github.com/BhupinderrSingh/DeFi-Stablecoin.git)
+cd DeFi-Stablecoin
 make install
 ```
 
@@ -65,9 +65,9 @@ make coverage
 ```
 
 ### 🔒 Security & Architecture
- DecentralizedStableCoin.sol: The ERC-20 token contract. It is governed by an Ownable modifier where the DSCEngine acts as the sole owner.
+* DecentralizedStableCoin.sol: The ERC-20 token contract. It is governed by an Ownable modifier where the DSCEngine acts as the sole owner.
 
- DSCEngine.sol: The core logic contract handling deposits, withdrawals, minting, burning, and liquidations. It never holds funds directly but manages the internal accounting and security checks.
+* DSCEngine.sol: The core logic contract handling deposits, withdrawals, minting, burning, and liquidations. It never holds funds directly but manages the internal accounting and security checks.
 
 ### 🤝 Acknowledgments
 Developed as a comprehensive demonstration of advanced Web3 engineering, secure smart contract architecture, and full-stack dApp integration. 
